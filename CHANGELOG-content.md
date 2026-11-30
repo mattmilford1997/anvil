@@ -4,6 +4,8 @@
 
 Bug fix (CoS-approved): removed Product/Offer JSON-LD from /pricing to clear GSC Merchant listings / Product snippets warnings; no copy or other schema changes.
 
+Follow-up: GSC indexing requested for https://www.anvilcontracts.com/pricing at 11:36 AM PT (CoS, www canonical). PR #76 deploy published 11:27 AM PT; IndexNow 200 at 11:30 AM PT. Also logged: the scheduled Foundry guest post /resources/entity-structure-before-payer-contracts went live at 11:27 AM PT on the PR #76 production rebuild (publishDate 2026-11-30) instead of the Dec 1 scheduled workflow; IndexNow 200 at 11:42 AM PT.
+
 Copy bug fix (CoS-approved, weekly content QA S2): the blog card text for /resources/credentialing-timeline-benchmark-by-payer (shown on the home page and /resources) replaced "Here is where those days go." with "Most of that time is waiting nobody tracks." via cardExcerpt; article page, meta and schema unchanged.
 
 ## 2026-11-18
