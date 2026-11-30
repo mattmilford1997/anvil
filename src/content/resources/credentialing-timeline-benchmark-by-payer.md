@@ -2,6 +2,7 @@
 title: "Credentialing timeline by payer: where the 90 to 120 days go"
 metaTitle: "Credentialing timeline by payer"
 excerpt: "Credentialing timeline by payer: end to end is commonly 90 to 120 days when unmanaged. Here is where those days go."
+cardExcerpt: "Credentialing timeline by payer: end to end is commonly 90 to 120 days when unmanaged. Most of that time is waiting nobody tracks."
 lede: "Credentialing is commonly cited at 90 to 120 days per clinician per payer when nobody manages it, and most of that time is waiting that nobody is tracking. Here's where the days go, how the main payer types differ, and the three interventions that cut the parts you control."
 summary:
   - "The average credentialing timeline is not a payer processing time. It is payer processing time plus application prep, plus bounce-backs, plus follow-up latency. The last two are yours to control."

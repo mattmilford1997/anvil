@@ -4,6 +4,8 @@
 
 Bug fix (CoS-approved): removed Product/Offer JSON-LD from /pricing to clear GSC Merchant listings / Product snippets warnings; no copy or other schema changes.
 
+Copy bug fix (CoS-approved, weekly content QA S2): the blog card text for /resources/credentialing-timeline-benchmark-by-payer (shown on the home page and /resources) replaced "Here is where those days go." with "Most of that time is waiting nobody tracks." via cardExcerpt; article page, meta and schema unchanged.
+
 ## 2026-11-18
 
 Scheduled guest post entity-structure-before-payer-contracts (publishDate 2026-11-30), Foundry PC guest post, one-off cross-brand exception approved by Matt via CoS Nov 18; reviewer: Chief of Staff (exact-head review). Listing cards use cardExcerpt instead of the meta description.
