@@ -4,7 +4,7 @@
 
 Bug fix (CoS-approved): removed Product/Offer JSON-LD from /pricing to clear GSC Merchant listings / Product snippets warnings; no copy or other schema changes.
 
-Copy bug fix (CoS-approved, weekly content QA S2): home page line "Here is where those days go." rewritten as "Here's where that time goes."; no other changes.
+Copy bug fix (CoS-approved, weekly content QA S2): the blog card text for /resources/credentialing-timeline-benchmark-by-payer (shown on the home page and /resources) replaced "Here is where those days go." with "Most of that time is waiting nobody tracks." via cardExcerpt; article page, meta and schema unchanged.
 
 ## 2026-11-18
 
