@@ -24,3 +24,31 @@ export const coverageSummary = {
   contracting: Object.values(coverage).filter((c) => c.contracting).length,
   medicaid: Object.values(coverage).filter((c) => c.medicaid).length,
 };
+
+/** 50 states plus DC. Puerto Rico and the Virgin Islands are rate-file only. */
+export const coverageAbbrs = ['AL', 'AK', 'AZ', 'AR', 'CA', 'CO', 'CT', 'DE', 'DC', 'FL', 'GA', 'HI', 'ID', 'IL', 'IN', 'IA', 'KS', 'KY', 'LA', 'ME', 'MD', 'MA', 'MI', 'MN', 'MS', 'MO', 'MT', 'NE', 'NV', 'NH', 'NJ', 'NM', 'NY', 'NC', 'ND', 'OH', 'OK', 'OR', 'PA', 'RI', 'SC', 'SD', 'TN', 'TX', 'UT', 'VT', 'VA', 'WA', 'WV', 'WI', 'WY'] as const;
+
+/** Caption shown on the coverage map for one abbreviation. */
+export function coverageLabel(abbr: string) {
+  const name = stateNames[abbr];
+  const row = coverage[abbr];
+  if (!name || !row) throw new Error(`Coverage toggle ${abbr} does not map to a data entry`);
+  return `${name}: ${row.rented ? 'live on rented PC' : 'not live'}${row.medicaid ? ', Medicaid live' : ''}`;
+}
+
+const seenPos = new Set<string>();
+for (const abbr of coverageAbbrs) {
+  const pos = tile[abbr];
+  const name = stateNames[abbr];
+  const row = coverage[abbr];
+  if (!pos || !name || !row) throw new Error(`Coverage toggle ${abbr} does not map to a data entry`);
+  const key = `${pos[0]},${pos[1]}`;
+  if (seenPos.has(key)) throw new Error(`Duplicate coverage tile position ${key}`);
+  seenPos.add(key);
+}
+if (Object.keys(tile).length !== coverageAbbrs.length || Object.keys(coverage).length !== coverageAbbrs.length) {
+  throw new Error(`Coverage map has ${Object.keys(tile).length} tiles and ${Object.keys(coverage).length} rows; expected ${coverageAbbrs.length}`);
+}
+for (const abbr of Object.keys(tile)) {
+  if (!stateNames[abbr] || !coverage[abbr]) throw new Error(`Coverage toggle ${abbr} does not map to a data entry`);
+}

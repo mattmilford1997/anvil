@@ -1,5 +1,5 @@
 ---
-import { tile, coverage, stateNames, coverageSummary } from '../data/coverage';
+import { tile, coverage, coverageLabel, coverageSummary } from '../data/coverage';
 interface Props { id?: string; title?: string }
 const { id = 'coverage', title = 'Where you can bill today' } = Astro.props;
 const cell = 44, gap = 4;
@@ -18,11 +18,13 @@ const entries = Object.entries(tile);
       <button type="button" data-layer="medicaid"><i class="sw sw-medicaid"></i>Medicaid live ({coverageSummary.medicaid})</button>
     </div>
   </div>
-  <svg viewBox={`0 0 ${W} ${H}`} class="map" role="img" aria-label="United States coverage map by state">
+  <svg viewBox={`0 0 ${W} ${H}`} class="map" role="group" aria-label="United States coverage map by state">
     {entries.map(([abbr, [x, y]]) => {
       const c = coverage[abbr];
+      if (!c) throw new Error(`Coverage toggle ${abbr} does not map to a data entry`);
+      const label = coverageLabel(abbr);
       return (
-        <g class="st" data-abbr={abbr} data-rented={c.rented} data-contracting={c.contracting} data-medicaid={c.medicaid} tabindex="0" role="button" aria-label={`${stateNames[abbr]}: ${c.rented ? 'live on rented PC' : 'not live'}${c.medicaid ? ', Medicaid live' : ''}`}>
+        <g id={`${id}-${abbr}`} class="st" data-abbr={abbr} data-rented={String(c.rented)} data-contracting={String(c.contracting)} data-medicaid={String(c.medicaid)} tabindex="0" role="button" aria-pressed="false" aria-label={label}>
           <rect x={x * (cell + gap)} y={y * (cell + gap)} width={cell} height={cell} rx="6" />
           <text x={x * (cell + gap) + cell / 2} y={y * (cell + gap) + cell / 2 + 5} text-anchor="middle">{abbr}</text>
         </g>
@@ -41,11 +43,13 @@ const entries = Object.entries(tile);
   .sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
   .sw-rented { background: var(--ink-3); } .sw-contracting { background: #7a9c94; } .sw-medicaid { background: var(--accent); }
   .map { width: 100%; max-width: 640px; height: auto; margin-inline: auto; display: block; }
-  .st rect { fill: var(--surface-2); transition: fill 0.15s; cursor: pointer; }
+  .st { cursor: pointer; }
+  .st rect { fill: var(--surface-2); transition: fill 0.15s; }
   .st text { font-size: 12px; font-weight: 600; fill: var(--muted); pointer-events: none; }
   .st.on rect { fill: var(--fill); }
   .st.on text { fill: #fff; }
-  .st:hover rect, .st:focus rect { stroke: var(--ink); stroke-width: 2; outline: none; }
+  .st:hover rect, .st:focus rect { stroke: var(--ink); stroke-width: 2; }
+  .st.picked rect, .st.picked:hover rect, .st.picked:focus rect { stroke: var(--accent); stroke-width: 3px; }
   .tip { min-height: 24px; margin-top: 12px; font-size: 14px; color: var(--ink); text-align: center; }
 </style>
 <script>
@@ -60,7 +64,25 @@ const entries = Object.entries(tile);
       cov.querySelectorAll('.legend button').forEach((x) => x.classList.remove('on')); b.classList.add('on'); apply(b.dataset.layer!);
     }));
     const show = (s: SVGGElement) => { tip.textContent = s.getAttribute('aria-label'); };
-    states.forEach((s) => { s.addEventListener('mouseenter', () => show(s)); s.addEventListener('focus', () => show(s)); s.addEventListener('click', () => show(s)); });
+    const pick = (s: SVGGElement) => {
+      if (!s.dataset.abbr) return;
+      states.forEach((other) => {
+        const on = other === s;
+        other.classList.toggle('picked', on);
+        other.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      show(s);
+    };
+    states.forEach((s) => {
+      s.addEventListener('mouseenter', () => show(s));
+      s.addEventListener('focus', () => show(s));
+      s.addEventListener('click', () => pick(s));
+      s.addEventListener('keydown', (event) => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        pick(s);
+      });
+    });
     apply('rented');
   });
 </script>
