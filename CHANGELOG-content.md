@@ -1,5 +1,9 @@
 # Content changelog
 
+## 2026-12-07
+
+Copy-only listing-card edit. `src/content/resources/entity-structure-before-payer-contracts.md` cardExcerpt (shown on `/` by ResourcesTeaser and on `/resources` by ArticleCard): "Payer contracts sit with a practice entity. Here is when to start forming your own PC." -> "Payer contracts sit with a practice entity. Learn when to start forming your own PC." Reason: Dec 7 weekly content QA: AI-style phrasing. Wording revised from the fragment "When to start forming your own PC." to a full sentence at reviewer request. lastmod unchanged. Status: awaiting CoS exact-head review. Merge held until after Dec 8 GSC re-read. Article page, meta description, schema, titles, and H1s unchanged.
+
 ## 2026-12-01
 
 Question-style title and H1 on `/solutions/behavioral-health` only, for the December 1 merge (one change type). Approved by Chief of Staff on November 23, 2026. The page's SEO title (which also feeds og:title and the Article JSON-LD headline) and visible H1 changed. Meta description, hero prompt, body copy, FAQs, links, figures, and breadcrumbs were not changed. No new URLs. This page was not known to be AI-cited; Bing AI Performance was not available, so citation status is unknown. Ship gate: a page ships only if Google URL Inspection shows a crawl after the November 17 package upgrade (merged 4:22 PM PT). The gate passed. Last Google crawl: November 21, 2026, 6:26 AM PT.
