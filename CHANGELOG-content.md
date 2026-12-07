@@ -2,7 +2,7 @@
 
 ## 2026-12-07
 
-Copy-only listing-card edit. `src/content/resources/entity-structure-before-payer-contracts.md` cardExcerpt (shown on `/` by ResourcesTeaser and on `/resources` by ArticleCard): "Payer contracts sit with a practice entity. Here is when to start forming your own PC." -> "Payer contracts sit with a practice entity. When to start forming your own PC." Reason: Dec 7 weekly content QA: AI-style phrasing. lastmod unchanged. Status: awaiting CoS exact-head review. Merge held until after Dec 8 GSC re-read. Article page, meta description, schema, titles, and H1s unchanged.
+Copy-only listing-card edit. `src/content/resources/entity-structure-before-payer-contracts.md` cardExcerpt (shown on `/` by ResourcesTeaser and on `/resources` by ArticleCard): "Payer contracts sit with a practice entity. Here is when to start forming your own PC." -> "Payer contracts sit with a practice entity. Learn when to start forming your own PC." Reason: Dec 7 weekly content QA: AI-style phrasing. Wording revised from the fragment "When to start forming your own PC." to a full sentence at reviewer request. lastmod unchanged. Status: awaiting CoS exact-head review. Merge held until after Dec 8 GSC re-read. Article page, meta description, schema, titles, and H1s unchanged.
 
 ## 2026-12-01
 
