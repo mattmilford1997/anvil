@@ -33,7 +33,7 @@ calendarWeek: 3
 dataReview: "cleared"
 draft: false
 ---
-The fear behind every cash-pay founder's insurance hesitation is the same: "we'll break the funnel that works." Fair. Most companies that add insurance badly do break it. Here is how the ones that don't do it.
+The fear behind every cash-pay founder's insurance hesitation is the same: "we'll break the funnel that works." Fair. Most companies that add insurance badly do break it. The ones that don't do it follow a two-phase plan.
 
 ## Phase 1: Go live where the lives are (weeks 1 to 8)
 *Pick states by covered lives in your existing demand, not by map size.* Pull your last six months of bookings and refund requests by state, then overlay the three to five largest commercial payers and the Medicaid MCOs in each. The states where your demand and a small number of dominant payers overlap are your Phase 1 list. Usually it is three to six states. Resist the urge to go 50-state on day one if your demand is concentrated. Check what those payers pay for your codes in [reimbursement rates by state and CPT code](/rates).

@@ -1,5 +1,14 @@
 # Content changelog
 
+## 2026-12-15
+
+Plain-voice copy fix (remove "this page"/"Here is" phrasing). Approved by Chief of Staff Dec 13. No title, H1, or lastmod changes.
+
+- `/solutions/switching` hero answer: "Keep billing on your current vendor while payer contracts are filed in your own entity, then move volume payer by payer. That is the Bridge alternative this page means. The sourced comparison is the fact table. This page does not copy it." -> "Keep billing on your current vendor while payer contracts are filed in your own entity, then move volume payer by payer. The sourced comparison is the fact table." Title, H1, and meta description unchanged. FAQ schema does not repeat this hero sentence, so it was left unchanged.
+- `/resources/cash-pay-to-insurance-two-phase-plan` opening paragraph, last sentence: "Here is how the ones that don't do it." -> "The ones that don't do it follow a two-phase plan."
+
+Controls left untouched: `/solutions/behavioral-health`, `/compare/bridge`, `/own-your-contracts`, `/platform/contracting`, and other resources.
+
 ## 2026-12-07
 
 Copy-only listing-card edit. `src/content/resources/entity-structure-before-payer-contracts.md` cardExcerpt (shown on `/` by ResourcesTeaser and on `/resources` by ArticleCard): "Payer contracts sit with a practice entity. Here is when to start forming your own PC." -> "Payer contracts sit with a practice entity. Learn when to start forming your own PC." Reason: Dec 7 weekly content QA: AI-style phrasing. Wording revised from the fragment "When to start forming your own PC." to a full sentence at reviewer request. lastmod unchanged. Status: awaiting CoS exact-head review. Merge held until after Dec 8 GSC re-read. Article page, meta description, schema, titles, and H1s unchanged.
