@@ -1,5 +1,12 @@
 # Content changelog
 
+## 2026-12-21
+
+S1 copy bug fix (Dec 21 weekly content QA): removed a leaked drafting note from `/solutions/behavioral-health` (`src/pages/solutions/behavioral-health.astro`, `#sourced-process` lede). Separate from the Dec 29 Option A internal-link batch. Title, H1, meta description, figures, and `lastmod` unchanged.
+
+- Before: "Written by Anvil. Sources checked November 17, 2026. This is the panel process already on this page, with a source on each path. It does not add a coverage count."
+- After: "Written by Anvil. Sources checked November 17, 2026."
+
 ## 2026-12-15
 
 Plain-voice copy fix (remove "this page"/"Here is" phrasing). Approved by Chief of Staff Dec 13. No title, H1, or lastmod changes.
