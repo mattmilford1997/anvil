@@ -1,5 +1,17 @@
 # Content changelog
 
+## 2026-12-28
+
+Dec 29 Option A batch: contextual internal links across the wedge cluster only (`/own-your-contracts`, `/solutions/switching`, `/compare/bridge`). Titles, H1s, meta descriptions, and `lastmod` unchanged. Control pages untouched: `/solutions/behavioral-health`, `/platform/contracting`, `/platform/rcm`, and `/rates` (including state and code pages). No new URLs. `/compare/bridge` was not retitled.
+
+Links added:
+
+- `/own-your-contracts` diligence section: "Anvil vs Bridge comparison" → `/compare/bridge`. Sentence: "On rental, the switching cost is a relaunch. The vendor comparison on who holds the contracts is the Anvil vs Bridge comparison. If a vendor already holds those contracts, the exit without a revenue gap is switching from a rental vendor without losing revenue."
+- `/own-your-contracts` diligence section: "switching from a rental vendor without losing revenue" → `/solutions/switching`. Same sentence as above.
+- `/compare/bridge` "Rental PC vs your own entity" card: "owning payer contracts instead of network rental" → `/own-your-contracts`. Sentence: "A rented PC is the fastest way to bill. It is the wrong place to stay. Anvil forms your professional corporation, and places a physician owner. The path from that rental to contracts your PC holds is owning payer contracts instead of network rental."
+
+`/solutions/switching` was left without a new outbound wedge link. Body copy already has five links to `/own-your-contracts` and three to `/compare/bridge`, and the remaining sections either already point at those destinations or sit next to a section that does. A further link would repeat the same destinations without a new reader need.
+
 ## 2026-12-21
 
 S1 copy bug fix (Dec 21 weekly content QA): removed a leaked drafting note from `/solutions/behavioral-health` (`src/pages/solutions/behavioral-health.astro`, `#sourced-process` lede). Separate from the Dec 29 Option A internal-link batch. Title, H1, meta description, figures, and `lastmod` unchanged.
