@@ -4,13 +4,15 @@
 
 Dec 29 Option A batch: contextual internal links across the wedge cluster only (`/own-your-contracts`, `/solutions/switching`, `/compare/bridge`). Titles, H1s, meta descriptions, and `lastmod` unchanged. Control pages untouched: `/solutions/behavioral-health`, `/platform/contracting`, `/platform/rcm`, and `/rates` (including state and code pages). No new URLs. `/compare/bridge` was not retitled.
 
-Links added:
+Link added:
 
-- `/own-your-contracts` diligence section: "Anvil vs Bridge comparison" → `/compare/bridge`. Sentence: "On rental, the switching cost is a relaunch. The vendor comparison on who holds the contracts is the Anvil vs Bridge comparison. If a vendor already holds those contracts, the exit without a revenue gap is switching from a rental vendor without losing revenue."
-- `/own-your-contracts` diligence section: "switching from a rental vendor without losing revenue" → `/solutions/switching`. Same sentence as above.
-- `/compare/bridge` "Rental PC vs your own entity" card: "owning payer contracts instead of network rental" → `/own-your-contracts`. Sentence: "A rented PC is the fastest way to bill. It is the wrong place to stay. Anvil forms your professional corporation, and places a physician owner. The path from that rental to contracts your PC holds is owning payer contracts instead of network rental."
+- `/own-your-contracts` diligence section: "keep billing there until each of your own contracts is effective" → `/solutions/switching`. Sentence: "On rental, leaving costs a relaunch because the payer contracts stay with the vendor. If a vendor holds those contracts today, keep billing there until each of your own contracts is effective, then move that payer's new visits to your PC."
 
-`/solutions/switching` was left without a new outbound wedge link. Body copy already has five links to `/own-your-contracts` and three to `/compare/bridge`, and the remaining sections either already point at those destinations or sit next to a section that does. A further link would repeat the same destinations without a new reader need.
+Dropped rather than forced:
+
+- A second `/compare/bridge` link from `/own-your-contracts`. The earlier draft sentence was circular and existed only to carry a link. The page already has a contextual Bridge link in the rental-problem section, and a second natural sentence that adds a new fact or next step was not available without repeating that comparison.
+- A new `/own-your-contracts` link on `/compare/bridge`. The earlier draft sentence existed only to carry a link. The neighboring card "You own the payer contracts" already links to `/own-your-contracts`, and the lede under the cards already links to `/own-your-contracts#rent-or-build`.
+- A new outbound wedge link from `/solutions/switching`. Body copy already has five links to `/own-your-contracts` and three to `/compare/bridge`, and the remaining sections either already point at those destinations or sit next to a section that does.
 
 ## 2026-12-21
 
