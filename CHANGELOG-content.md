@@ -1,5 +1,19 @@
 # Content changelog
 
+## 2026-12-28
+
+Dec 29 Option A batch: contextual internal links across the wedge cluster only (`/own-your-contracts`, `/solutions/switching`, `/compare/bridge`). Titles, H1s, meta descriptions, and `lastmod` unchanged. Control pages untouched: `/solutions/behavioral-health`, `/platform/contracting`, `/platform/rcm`, and `/rates` (including state and code pages). No new URLs. `/compare/bridge` was not retitled.
+
+Link added:
+
+- `/own-your-contracts` diligence section: "keep billing there until each of your own contracts is effective" → `/solutions/switching`. Sentence: "On rental, leaving costs a relaunch because the payer contracts stay with the vendor. If a vendor holds those contracts today, keep billing there until each of your own contracts is effective, then move that payer's new visits to your PC."
+
+Dropped rather than forced:
+
+- A second `/compare/bridge` link from `/own-your-contracts`. The earlier draft sentence was circular and existed only to carry a link. The page already has a contextual Bridge link in the rental-problem section, and a second natural sentence that adds a new fact or next step was not available without repeating that comparison.
+- A new `/own-your-contracts` link on `/compare/bridge`. The earlier draft sentence existed only to carry a link. The neighboring card "You own the payer contracts" already links to `/own-your-contracts`, and the lede under the cards already links to `/own-your-contracts#rent-or-build`.
+- A new outbound wedge link from `/solutions/switching`. Body copy already has five links to `/own-your-contracts` and three to `/compare/bridge`, and the remaining sections either already point at those destinations or sit next to a section that does.
+
 ## 2026-12-21
 
 S1 copy bug fix (Dec 21 weekly content QA): removed a leaked drafting note from `/solutions/behavioral-health` (`src/pages/solutions/behavioral-health.astro`, `#sourced-process` lede). Separate from the Dec 29 Option A internal-link batch. Title, H1, meta description, figures, and `lastmod` unchanged.
